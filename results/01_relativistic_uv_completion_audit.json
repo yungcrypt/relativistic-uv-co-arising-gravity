@@ -1,0 +1,239 @@
+{
+  "audit_1_dispersion_and_ghosts": {
+    "lam_D_pc": 0.45,
+    "aether_projected_dispersion": {
+      "single_helmholtz_m1": {
+        "pure_mode_omega_sq_min": 9.99999999999e-13,
+        "pure_mode_v_ph_max_c": 0.9999999999995001,
+        "pure_mode_v_g_min_c": 9.999999999985e-19,
+        "pure_mode_v_g_max_c": 0.9999999999984999,
+        "pure_mode_negative_vg_band": false,
+        "total_mode_v_ph_max_c": 0.9999999999997501,
+        "total_mode_v_g_min_c": 0.6711681442497088,
+        "total_mode_v_g_max_c": 0.9999999999992273,
+        "total_mode_strictly_subluminal": true,
+        "total_mode_positive_group_vel_all_k": true
+      },
+      "paper7_symmetric_double_m2": {
+        "pure_mode_omega_sq_min": 9.999999999979999e-13,
+        "pure_mode_v_ph_max_c": 0.999999999999,
+        "pure_mode_v_g_min_c": -0.1249969208628134,
+        "pure_mode_v_g_max_c": 0.9999999999969998,
+        "pure_mode_negative_vg_band": true,
+        "total_mode_v_ph_max_c": 0.9999999999995001,
+        "total_mode_v_g_min_c": 0.6315104603321373,
+        "total_mode_v_g_max_c": 0.9999999999984636,
+        "total_mode_strictly_subluminal": true,
+        "total_mode_positive_group_vel_all_k": true
+      }
+    },
+    "deep_mond_roton_scan": {
+      "chiM_0.1": {
+        "m1_min_vg": 0.947650710426263,
+        "m1_max_vg": 0.999999999999865,
+        "m2_min_vg": 0.9417696071568535,
+        "m2_max_vg": 0.9999999999997182
+      },
+      "chiM_1.0": {
+        "m1_min_vg": 0.6711681442497088,
+        "m1_max_vg": 0.9999999999992364,
+        "m2_min_vg": 0.6315104603321373,
+        "m2_max_vg": 0.9999999999984636
+      },
+      "chiM_5.0": {
+        "m1_min_vg": 0.3432640351214342,
+        "m1_max_vg": 0.9999999999987272,
+        "m2_min_vg": 0.2554825945109105,
+        "m2_max_vg": 0.9999999999974454
+      },
+      "chiM_10.0": {
+        "m1_min_vg": 0.23242324728225938,
+        "m1_max_vg": 0.9999999999986,
+        "m2_min_vg": 0.12611674351494884,
+        "m2_max_vg": 0.999999999997209
+      },
+      "chiM_100.0": {
+        "m1_min_vg": 0.05077769580090408,
+        "m1_max_vg": 0.9999999999984818,
+        "m2_min_vg": -0.08204533566902672,
+        "m2_max_vg": 0.9999999999969635
+      }
+    },
+    "naive_lorentz_pv_ghost_mass_ev": 1.421095980287268e-23,
+    "verdict_ghost_avoidance": "Naive 4D (1 + lam_D^2 Box)^-1 creates a Pauli-Villars ghost at M_ghost = 1.42e-23 eV (instantaneous vacuum decay). Projecting onto the Aether spatial metric q^{mu nu} = g^{mu nu} + A^mu A^nu eliminates all higher time derivatives identically (0 ghosts), keeps c_GW = c, and guarantees strict subluminality 0 <= |v_g|, v_ph <= c_s0 <= c across all 12 decades of k. Bonus discovery: for m=2 in deep MOND (chi_M >= 10), d(omega)/dk develops a real superfluid roton-like backward-wave band (v_g < 0, still |v_g| < c and omega^2 > 0, no instability!), whereas m=1 has v_g > 0 monotonically everywhere."
+  },
+  "audit_2_strong_field_bh_ns": {
+    "x0_unified": 4.700946486826538e-06,
+    "strong_field_cases": {
+      "Earth_1AU": {
+        "x_depth": 9.870927200526252e-09,
+        "a_eff_over_a0": 0.9999955909668089,
+        "u_dimensionless": 49419074.91737928,
+        "water_gr_deviation_exp_minus_u": 9.85967654375977e-305,
+        "wind_max_repulsion_over_x": 476.2416327592726
+      },
+      "Saturn_9.58AU": {
+        "x_depth": 1.0303681837710074e-09,
+        "a_eff_over_a0": 0.999999951958756,
+        "u_dimensionless": 538470.2320115103,
+        "water_gr_deviation_exp_minus_u": 9.85967654375977e-305,
+        "wind_max_repulsion_over_x": 4562.394841833831
+      },
+      "Neutron_Star_1.4Msun_12km": {
+        "x_depth": 0.1722781306205679,
+        "a_eff_over_a0": 7.445781942645911e-10,
+        "u_dimensionless": 1.4441049314809113e+31,
+        "water_gr_deviation_exp_minus_u": 9.85967654375977e-305,
+        "wind_max_repulsion_over_x": 2.7286960160834845e-05
+      },
+      "Black_Hole_10Msun_horizon": {
+        "x_depth": 0.5,
+        "a_eff_over_a0": 8.839559148021329e-11,
+        "u_dimensionless": 1.4344525978212028e+32,
+        "water_gr_deviation_exp_minus_u": 9.85967654375977e-305,
+        "wind_max_repulsion_over_x": 9.401892973653075e-06
+      }
+    },
+    "verdict": "CRITICAL ADVANTAGE OF ATTENUATING (s=-1) WATER: unlike amplifying (s=+1) EMOND where a_eff(x) grows as x^2 near horizons (fighting GR recovery unless capped), attenuating (s=-1) Water drives a_eff(x) -> 0 as x^-2 near NS/BH horizons! Thus u = g_N/a_eff -> infinity even FASTER than in standard MOND (u_NS ~ 1.6e30, u_BH ~ 1.4e32), forcing Water deviations to EXACT zero (exp(-10^30)) while the Wind barrier is strictly bounded by c_max^2/c^2 = 4.7e-6 << 1 (impossible to destabilize a NS or BH horizon!)."
+  },
+  "audit_3_uv_energy_density_and_scales": {
+    "u_Water_J_m3": 8.584537631374424e-12,
+    "u_Water_erg_cm3": 8.584537631374424e-11,
+    "u_Lambda_J_m3": 5.253229220958007e-10,
+    "u_Water_over_u_Lambda": 0.01634144879329842,
+    "E_Water_meV": 0.8010165352686902,
+    "E_Lambda_meV": 2.2403653229347307,
+    "c_max_from_uWind_eq_uWater_at_1000rc_kms": 1003.0238674010725,
+    "exact_identity_check": "x_0 = (2/3) * K_2 / Delta_max  (8 pi G cancels identically!)",
+    "rho_max_scan": {
+      "delta_200": {
+        "rho_max_Msun_pc3": 2.5214883280370218e-05,
+        "c_max_uW_eq_uWater_kms": 2242.8295505635333,
+        "c_max_uW_eq_half_uWater_kms": 1585.9199842490511,
+        "x0_uW_eq_uWater": 5.5969462117047095e-05
+      },
+      "delta_500": {
+        "rho_max_Msun_pc3": 6.303720820092555e-05,
+        "c_max_uW_eq_uWater_kms": 1418.4899566625095,
+        "c_max_uW_eq_half_uWater_kms": 1003.0238674010725,
+        "x0_uW_eq_uWater": 2.2387784846818837e-05
+      },
+      "delta_1000": {
+        "rho_max_Msun_pc3": 0.0001260744164018511,
+        "c_max_uW_eq_uWater_kms": 1003.0238674010725,
+        "c_max_uW_eq_half_uWater_kms": 709.2449783312547,
+        "x0_uW_eq_uWater": 1.119389242340942e-05
+      },
+      "delta_2000": {
+        "rho_max_Msun_pc3": 0.0002521488328037022,
+        "c_max_uW_eq_uWater_kms": 709.2449783312547,
+        "c_max_uW_eq_half_uWater_kms": 501.51193370053625,
+        "x0_uW_eq_uWater": 5.596946211704709e-06
+      }
+    },
+    "r_M_solar_pc": 0.03408169732148939,
+    "gl_order_parameter_at_0.45pc": {
+      "m_chi_ev": 1.4210959802872678e-23,
+      "v_chi_GeV": 127704013.04578546,
+      "v_chi_over_MPl": 5.244517989559978e-11
+    },
+    "gl_domain_wall_by_vev": {
+      "Electroweak_246GeV": {
+        "v_chi_GeV": 246.0,
+        "predicted_lambda_D_pc": 8.668482482246737e-07,
+        "self_coupling_lambda": 4.496612753750675e-58,
+        "in_paper7_window_0.05_to_3pc": false
+      },
+      "PQ_Axion_1e9GeV": {
+        "v_chi_GeV": 1000000000.0,
+        "predicted_lambda_D_pc": 3.5237733667669664,
+        "self_coupling_lambda": 1.6467433425340034e-84,
+        "in_paper7_window_0.05_to_3pc": false
+      },
+      "PQ_Axion_1e11GeV": {
+        "v_chi_GeV": 100000000000.0,
+        "predicted_lambda_D_pc": 352.37733667669676,
+        "self_coupling_lambda": 1.6467433425340033e-92,
+        "in_paper7_window_0.05_to_3pc": false
+      },
+      "GUT_1e16GeV": {
+        "v_chi_GeV": 1e+16,
+        "predicted_lambda_D_pc": 35237733.66766967,
+        "self_coupling_lambda": 1.6467433425340027e-112,
+        "in_paper7_window_0.05_to_3pc": false
+      },
+      "Planck_2.4e18GeV": {
+        "v_chi_GeV": 2.435e+18,
+        "predicted_lambda_D_pc": 8580388148.077563,
+        "self_coupling_lambda": 4.684142020348915e-122,
+        "in_paper7_window_0.05_to_3pc": false
+      }
+    },
+    "fermi_degeneracy_mass_at_1000rc_650kms_ev": 3.215007265958063,
+    "fermi_degeneracy_mass_at_spiral_200kms_ev": 23.2240382380925
+  },
+  "audit_4_flrw_cosmology_and_lensing": {
+    "z_peak_absolute_rho": 14.588297694093596,
+    "c_ad2_peak_absolute_rho": 7.051419730239806e-06,
+    "k_J_peak_absolute_rho_h_Mpc": 0.27843271592991764,
+    "flrw_absolute_rho_trace": [
+      {
+        "z": 0.0,
+        "u_rho_over_1000rc": 0.000264,
+        "c_ad2_over_c2": 9.549048937268468e-27
+      },
+      {
+        "z": 1.0,
+        "u_rho_over_1000rc": 0.002112,
+        "c_ad2_over_c2": 2.5032258846113054e-21
+      },
+      {
+        "z": 4.2,
+        "u_rho_over_1000rc": 0.037120512,
+        "c_ad2_over_c2": 7.379387261220737e-14
+      },
+      {
+        "z": 10.0,
+        "u_rho_over_1000rc": 0.35138400000000003,
+        "c_ad2_over_c2": 5.2892614175158074e-08
+      },
+      {
+        "z": 14.0,
+        "u_rho_over_1000rc": 0.891,
+        "c_ad2_over_c2": 6.269353221403794e-06
+      },
+      {
+        "z": 15.0,
+        "u_rho_over_1000rc": 1.081344,
+        "c_ad2_over_c2": 6.677094003426841e-06
+      },
+      {
+        "z": 20.0,
+        "u_rho_over_1000rc": 2.444904,
+        "c_ad2_over_c2": 1.308303398930949e-07
+      },
+      {
+        "z": 50.0,
+        "u_rho_over_1000rc": 35.019864,
+        "c_ad2_over_c2": 1.5291490750373313e-14
+      },
+      {
+        "z": 1100.0,
+        "u_rho_over_1000rc": 352343.19146400003,
+        "c_ad2_over_c2": 1.474148568685583e-38
+      },
+      {
+        "z": 100000.0,
+        "u_rho_over_1000rc": 264007920079.2003,
+        "c_ad2_over_c2": 8.32980479378231e-74
+      }
+    ],
+    "covariant_aether_expansion_fix": {
+      "definition": "rho_crit_cov(x) = (nabla_mu A^mu)^2 / (24 pi G)  [exact local covariant scalar!]",
+      "u_cov_bg_max_all_z": 0.001,
+      "c_ad2_bg_max_all_z": 2.820567892095923e-23,
+      "c_ad2_lya_delta5_filament": 1.3159641557362738e-18,
+      "reduces_to_1000_rhocrit0_today": true
+    }
+  }
+}

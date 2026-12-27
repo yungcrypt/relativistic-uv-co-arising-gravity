@@ -1,0 +1,152 @@
+{
+  "born_infeld_proca_uv_and_lya": {
+    "c_max_kms": 709.2449783312547,
+    "x0": 5.596946211704709e-06,
+    "Lambda_W_meV": 0.8010165352686902,
+    "lyman_alpha_T2_z4p2": {
+      "p1_absolute_rho_max": {
+        "k_1hMpc": 0.02322475853544045,
+        "k_5hMpc": 0.0011738195739951543,
+        "k_10hMpc": 0.0007188417481621834
+      },
+      "p1_aether_covariant": {
+        "k_1hMpc": 0.9927600037005166,
+        "k_5hMpc": 0.8323644429384547,
+        "k_10hMpc": 0.46811443381690065
+      },
+      "p3_absolute_rho_max": {
+        "k_1hMpc": 0.0033827674873343687,
+        "k_5hMpc": 0.32277814933662574,
+        "k_10hMpc": 0.10233132325097365
+      },
+      "p3_aether_covariant": {
+        "k_1hMpc": 0.9999999961893886,
+        "k_5hMpc": 0.9999999047348078,
+        "k_10hMpc": 0.9999996189392665
+      },
+      "p6_absolute_rho_max": {
+        "k_1hMpc": 0.00025669126602559643,
+        "k_5hMpc": 0.9678981650244912,
+        "k_10hMpc": 1.937020599995848
+      },
+      "p6_aether_covariant": {
+        "k_1hMpc": 1.0,
+        "k_5hMpc": 1.0,
+        "k_10hMpc": 1.0
+      }
+    },
+    "born_infeld_proca_microphysics": {
+      "Heavy_1GeV_ultraweak": {
+        "m0_GeV": 1.0,
+        "g_V": 1e-12,
+        "V_max_GeV": 5596946.211704709,
+        "M_V_eV": 1.1463885224268236e-22,
+        "range_rV_pc": 0.055783286261058225,
+        "bullet_sigma_over_m_cm2_g": 1.1551030220074014e-43,
+        "pass_bullet_sigma_lt_1": true,
+        "rV_in_sub_kpc_mean_field_window": true
+      },
+      "Heavy_100GeV_weak": {
+        "m0_GeV": 100.0,
+        "g_V": 1e-10,
+        "V_max_GeV": 5596946.211704709,
+        "M_V_eV": 1.1463885224268236e-22,
+        "range_rV_pc": 0.055783286261058225,
+        "bullet_sigma_over_m_cm2_g": 1.2349277875902435e-41,
+        "pass_bullet_sigma_lt_1": true,
+        "rV_in_sub_kpc_mean_field_window": true
+      },
+      "Heavy_1TeV_gauge": {
+        "m0_GeV": 1000.0,
+        "g_V": 1e-09,
+        "V_max_GeV": 5596946.211704709,
+        "M_V_eV": 1.1463885224268236e-22,
+        "range_rV_pc": 0.055783286261058225,
+        "bullet_sigma_over_m_cm2_g": 1.2748401703816648e-40,
+        "pass_bullet_sigma_lt_1": true,
+        "rV_in_sub_kpc_mean_field_window": true
+      },
+      "Superheavy_1e6GeV_gauge": {
+        "m0_GeV": 1000000.0,
+        "g_V": 1e-06,
+        "V_max_GeV": 5596946.211704709,
+        "M_V_eV": 1.1463885224268236e-22,
+        "range_rV_pc": 0.055783286261058225,
+        "bullet_sigma_over_m_cm2_g": 1.3945773187559272e-37,
+        "pass_bullet_sigma_lt_1": true,
+        "rV_in_sub_kpc_mean_field_window": true
+      },
+      "GUT_1e14GeV_order1": {
+        "m0_GeV": 100000000000000.0,
+        "g_V": 1.0,
+        "V_max_GeV": 559694621.1704708,
+        "M_V_eV": 1.1463885224268238e-24,
+        "range_rV_pc": 5.578328626105821,
+        "bullet_sigma_over_m_cm2_g": 1.7937011466701374e-37,
+        "pass_bullet_sigma_lt_1": true,
+        "rV_in_sub_kpc_mean_field_window": true
+      }
+    }
+  },
+  "schwarzschild_horizon_regularity": {
+    "M_bh_Msun": 10.0,
+    "r_s_km": 29.533393820668785,
+    "horizon_trace": [
+      {
+        "r_over_rs": 100.0,
+        "A_norm_exact_minus1": -1.0,
+        "theta_rs_over_c_finite": -0.0015,
+        "x_depth": 0.005,
+        "a_eff_over_a0": 1.253030705780711e-06,
+        "max_water_force_over_gN": 9.882001286772802e-25,
+        "max_proca_barrier_over_x": 0.0011193892423409417
+      },
+      {
+        "r_over_rs": 10.0,
+        "A_norm_exact_minus1": -1.0,
+        "theta_rs_over_c_finite": -0.04743416490252569,
+        "x_depth": 0.05,
+        "a_eff_over_a0": 1.2530322601677291e-08,
+        "max_water_force_over_gN": 9.882013545414545e-29,
+        "max_proca_barrier_over_x": 0.00011193892423409418
+      },
+      {
+        "r_over_rs": 2.0,
+        "A_norm_exact_minus1": -1.0,
+        "theta_rs_over_c_finite": -0.5303300858899107,
+        "x_depth": 0.25,
+        "a_eff_over_a0": 5.012129100962368e-10,
+        "max_water_force_over_gN": 1.5811221862858193e-31,
+        "max_proca_barrier_over_x": 2.2387784846818837e-05
+      },
+      {
+        "r_over_rs": 1.0001,
+        "A_norm_exact_minus1": -1.0,
+        "theta_rs_over_c_finite": -1.4997750281217193,
+        "x_depth": 0.49995000499950004,
+        "a_eff_over_a0": 1.2532828946970524e-10,
+        "max_water_force_over_gN": 9.885967066428417e-33,
+        "max_proca_barrier_over_x": 1.119501181265176e-05
+      },
+      {
+        "r_over_rs": 1.0,
+        "A_norm_exact_minus1": -1.0,
+        "theta_rs_over_c_finite": -1.5,
+        "x_depth": 0.5,
+        "a_eff_over_a0": 1.253032275711619e-10,
+        "max_water_force_over_gN": 9.882013668001118e-33,
+        "max_proca_barrier_over_x": 1.1193892423409418e-05
+      },
+      {
+        "r_over_rs": 0.5,
+        "A_norm_exact_minus1": -1.0000000000000004,
+        "theta_rs_over_c_finite": -4.242640687119286,
+        "x_depth": 1.0,
+        "a_eff_over_a0": 3.1325806895734394e-11,
+        "max_water_force_over_gN": 6.176258543081127e-34,
+        "max_proca_barrier_over_x": 5.596946211704709e-06
+      }
+    ],
+    "all_regular_across_horizon": true
+  }
+}

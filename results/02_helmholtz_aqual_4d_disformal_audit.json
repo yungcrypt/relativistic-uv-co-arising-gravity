@@ -1,0 +1,128 @@
+{
+  "n_sparc_galaxies": 0,
+  "sparc_boltzmann_qumond_ref_dex": NaN,
+  "helmholtz_aqual_4d_aest_models": {
+    "AQUAL_exp_sat": {
+      "x_c": 0.5,
+      "sparc_rms_dex": NaN,
+      "y_ext_mw": 1.2785192507084027,
+      "x_0_mw": 0.4984948535606837,
+      "chi_0_mw": 2.564759177704858,
+      "L_0_mw": 63.66372150942256,
+      "unscreened_WB_10kAU_pct": 3.4729934815354246,
+      "lam_D_scan": {
+        "lamD_0.10pc": {
+          "Cassini_Q2_e27": 0.020938496237070746,
+          "Cassini_sigma_Park26": 0.8772563909794051,
+          "Pitjev_rho_ph_gcc": 1.9029978185980003e-22,
+          "Pitjev_pass": true,
+          "WB_10kAU_boost_pct": 0.04684940021071338,
+          "WB_pass_lt_1pct": true,
+          "OpenCluster_5pc_MOND_retention_pct": 100.0,
+          "ALL_4_SMALL_SCALE_GATES_PASS": true
+        },
+        "lamD_0.20pc": {
+          "Cassini_Q2_e27": 0.0026173120296338432,
+          "Cassini_sigma_Park26": 0.8874348266502035,
+          "Pitjev_rho_ph_gcc": 2.3787472732475004e-23,
+          "Pitjev_pass": true,
+          "WB_10kAU_boost_pct": 0.007001270950079963,
+          "WB_pass_lt_1pct": true,
+          "OpenCluster_5pc_MOND_retention_pct": 99.9999995298931,
+          "ALL_4_SMALL_SCALE_GATES_PASS": true
+        },
+        "lamD_0.45pc": {
+          "Cassini_Q2_e27": 0.00022977773648362966,
+          "Cassini_sigma_Park26": 0.8887612345908424,
+          "Pitjev_rho_ph_gcc": 2.0883377981871066e-24,
+          "Pitjev_pass": true,
+          "WB_10kAU_boost_pct": 0.0006793884809619399,
+          "WB_pass_lt_1pct": true,
+          "OpenCluster_5pc_MOND_retention_pct": 99.88964435837443,
+          "ALL_4_SMALL_SCALE_GATES_PASS": true
+        },
+        "lamD_1.00pc": {
+          "Cassini_Q2_e27": 2.093849623707075e-05,
+          "Cassini_sigma_Park26": 0.8888772563909794,
+          "Pitjev_rho_ph_gcc": 1.902997818598001e-25,
+          "Pitjev_pass": true,
+          "WB_10kAU_boost_pct": 6.471154292420067e-05,
+          "WB_pass_lt_1pct": true,
+          "OpenCluster_5pc_MOND_retention_pct": 87.5347980516919,
+          "ALL_4_SMALL_SCALE_GATES_PASS": false
+        },
+        "lamD_2.00pc": {
+          "Cassini_Q2_e27": 2.617312029633844e-06,
+          "Cassini_sigma_Park26": 0.8888874348266502,
+          "Pitjev_rho_ph_gcc": 2.3787472732475012e-26,
+          "Pitjev_pass": true,
+          "WB_10kAU_boost_pct": 8.237078152895094e-06,
+          "WB_pass_lt_1pct": true,
+          "OpenCluster_5pc_MOND_retention_pct": 45.618688411667044,
+          "ALL_4_SMALL_SCALE_GATES_PASS": false
+        }
+      }
+    },
+    "AQUAL_algebraic_sat": {
+      "x_c": 0.5,
+      "sparc_rms_dex": NaN,
+      "y_ext_mw": 1.3185871989117581,
+      "x_0_mw": 0.4584269053573282,
+      "chi_0_mw": 2.8763303015209463,
+      "L_0_mw": 11.548697642250637,
+      "unscreened_WB_10kAU_pct": 6.3683051721365125,
+      "lam_D_scan": {
+        "lamD_0.10pc": {
+          "Cassini_Q2_e27": 0.0283261553000734,
+          "Cassini_sigma_Park26": 0.8731521359444037,
+          "Pitjev_rho_ph_gcc": 3.5391128592237564e-22,
+          "Pitjev_pass": true,
+          "WB_10kAU_boost_pct": 0.08711095186126894,
+          "WB_pass_lt_1pct": true,
+          "OpenCluster_5pc_MOND_retention_pct": 100.0,
+          "ALL_4_SMALL_SCALE_GATES_PASS": true
+        },
+        "lamD_0.20pc": {
+          "Cassini_Q2_e27": 0.003540769412509175,
+          "Cassini_sigma_Park26": 0.8869217947708282,
+          "Pitjev_rho_ph_gcc": 4.4238910740296955e-23,
+          "Pitjev_pass": true,
+          "WB_10kAU_boost_pct": 0.013020268417807124,
+          "WB_pass_lt_1pct": true,
+          "OpenCluster_5pc_MOND_retention_pct": 99.9999995298931,
+          "ALL_4_SMALL_SCALE_GATES_PASS": true
+        },
+        "lamD_0.45pc": {
+          "Cassini_Q2_e27": 0.00031084944087872055,
+          "Cassini_sigma_Park26": 0.8887161947550674,
+          "Pitjev_rho_ph_gcc": 3.8838001198614626e-24,
+          "Pitjev_pass": true,
+          "WB_10kAU_boost_pct": 0.0012634935593336394,
+          "WB_pass_lt_1pct": true,
+          "OpenCluster_5pc_MOND_retention_pct": 99.88964435837443,
+          "ALL_4_SMALL_SCALE_GATES_PASS": true
+        },
+        "lamD_1.00pc": {
+          "Cassini_Q2_e27": 2.832615530007341e-05,
+          "Cassini_sigma_Park26": 0.8888731521359444,
+          "Pitjev_rho_ph_gcc": 3.539112859223758e-25,
+          "Pitjev_pass": true,
+          "WB_10kAU_boost_pct": 0.00012034768916979743,
+          "WB_pass_lt_1pct": true,
+          "OpenCluster_5pc_MOND_retention_pct": 87.5347980516919,
+          "ALL_4_SMALL_SCALE_GATES_PASS": false
+        },
+        "lamD_2.00pc": {
+          "Cassini_Q2_e27": 3.540769412509176e-06,
+          "Cassini_sigma_Park26": 0.8888869217947708,
+          "Pitjev_rho_ph_gcc": 4.4238910740296976e-26,
+          "Pitjev_pass": true,
+          "WB_10kAU_boost_pct": 1.5318960389087977e-05,
+          "WB_pass_lt_1pct": true,
+          "OpenCluster_5pc_MOND_retention_pct": 45.618688411667044,
+          "ALL_4_SMALL_SCALE_GATES_PASS": false
+        }
+      }
+    }
+  }
+}

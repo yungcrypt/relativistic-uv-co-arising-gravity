@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "Relativistic and Ultraviolet Completion of the Co-Arising Gravitational Vacuum: Disformal Aether-Projected Helmholtz-AQUAL, Einstein-Aether PPN Stability, and Born-Infeld Proca Phase Coexistence",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-27",
+    "creators": [
+      {
+        "name": "Barrett, Peyton Randolph",
+        "affiliation": "Independent Theoretical Physics Research"
+      }
+    ],
+    "description": "We construct and stress-test a single four-dimensional Einstein-compatible master action unifying small-scale conservative Helmholtz screening (lambda_D), complementary galactic-to-cluster Water-Wind phase partitioning (c_max, x_0), and precision relativistic cosmology. First, we show that naively promoting static Helmholtz screening to (1 + lambda_D^2 Box)^-1 creates a Pauli-Villars ghost at 1.42e-23 eV, whereas projecting the constraint onto the Aether spatial metric q^{mu nu} = g^{mu nu} + A^mu A^nu and coupling matter and light universally to a single disformal metric g_tilde_{mu nu}[phi_tilde] guarantees c_GW = c, exact lensing equivalence (Phi_lens = Psi_dyn, gamma_PPN = 1), zero ghosts, strict subluminality across 12 decades of wavenumber, and exact Noether momentum conservation. Pairing this filter with the zero-parameter convex extra-field AQUAL Lagrangian J(X) = -ln(1 - sqrt(X)) - sqrt(X) - X/2 ties McGaugh's SPARC scatter (0.11602 dex across 83 spirals) while full nonlinear 2D and 3D PDE solves at lambda_D = 0.45 pc pass 3D Cassini Q_2 (+0.00040e-27 s^-2, 0.889 sigma), Pitjev phantom density (8.09e-24 g/cm^3), 1 AU (1.38e-17), spike-free wide binaries (+0.00067% at 10 kAU), 500 M_sun open clusters (94.8-99.5% retention), and 3D active-MOND Noether momentum convergence to 4.40e-11 F_ph. Second, we resolve the Einstein-Aether PPN alpha_1 failure of pure-Maxwell Aether, prove an exact algebraic manifold where alpha_2 = 0 and c_S = c identically, and identify an untuned open band (c_1 = -c_3 = 0.10, c_14 = 5e-10, c_2 = 0.05) clearing all six relativistic bounds while remaining caustic-free (|delta theta / theta_0| = 0.23 < 1). Third, we show that a relativistic Born-Infeld saturating Proca vector at the Water vacuum polarization energy density Lambda_W^4 = a_0^2/(8 pi G) (Lambda_W = 0.801 meV) simultaneously derives c_max = 709.2 km/s, sub-parsec mediator range r_V = 0.056-5.58 pc, collisionless Bullet scattering (sigma/m ~ 10^-43 to 10^-37 cm^2/g), Lyman-alpha survival (T^2 = 1.0000 for Aether-covariant p >= 3), and smooth Painleve-Gullstrand 10 M_sun black-hole horizon regularity.",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "relativistic modified gravity",
+      "Einstein-Aether theory",
+      "AQUAL",
+      "Helmholtz screening",
+      "Born-Infeld Proca",
+      "Cassini",
+      "wide binaries",
+      "Bullet Cluster",
+      "black hole horizon",
+      "Lyman-alpha forest"
+    ],
+    "language": "eng"
+  }
+}

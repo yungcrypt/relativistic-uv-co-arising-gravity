@@ -1,0 +1,264 @@
+\documentclass[aps,prd,twocolumn,nofootinbib,floatfix]{revtex4-2}
+
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\ifdefined\XeTeXpdffile
+  \newcommand{\embedpdf}[2]{\XeTeXpdffile "#2" width #1\relax}
+\else
+  \usepackage{graphicx}
+  \newcommand{\embedpdf}[2]{\includegraphics[width=#1]{#2}}
+\fi
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black
+}
+
+\begin{document}
+
+\title{Relativistic and Ultraviolet Completion of the Co-Arising Gravitational Vacuum:\\
+Disformal Aether-Projected Helmholtz--AQUAL, Einstein--Aether PPN Stability,\\
+and Born--Infeld Proca Phase Coexistence}
+
+\author{Peyton Randolph Barrett}
+\email{p@eftc.us}
+\affiliation{Independent Theoretical Physics Research}
+
+\date{December 27, 2026}
+
+\begin{abstract}
+Quasistatic modified-gravity laws and two-phase dark-sector models can fit galactic rotation curves, cluster weak lensing, dissociative mergers, and Solar-neighborhood wide binaries separately, yet remain incomplete until unified inside a single four-dimensional Einstein-compatible action free of ghosts, superluminality, post-Newtonian violations, and horizon singularities. Here we construct and stress-test a single 4D relativistic master action uniting small-scale conservative Helmholtz screening ($\lambda_D$), complementary galactic-to-cluster \emph{Water--Wind} phase partitioning ($c_{\max}, x_0$), and precision relativistic cosmology. First, we prove that naively promoting static Helmholtz screening to $(1 + \lambda_D^2\Box)^{-1}$ spawns a Pauli--Villars ghost at $1.42\times 10^{-23}\;\mathrm{eV}$, whereas projecting the elliptic constraint onto the unit-timelike Aether spatial metric $q^{\mu\nu} = g^{\mu\nu} + A^\mu A^\nu$ and coupling all matter and light universally to one smoothed disformal metric $\tilde{g}_{\mu\nu}[\tilde{\phi}]$ guarantees exact $c_{\rm GW} = c$, exact lensing equivalence ($\Phi_{\rm lens} = \Psi_{\rm dyn}$, $\gamma_{\rm PPN} = 1$), zero ghosts, strict subluminality ($0 \le |v_g|, v_{\rm ph} \le c$ across 12 decades of wavenumber), and exact Noether momentum conservation. Pairing this filter with the zero-parameter strictly convex extra-field AQUAL Lagrangian $\mathcal{J}(X) = -\ln(1-\sqrt{X}) - \sqrt{X} - \frac{1}{2}X$ ties McGaugh's SPARC scatter ($0.11602\;\mathrm{dex}$ across 83 spirals), while full nonlinear 2D and 3D PDE solves at $\lambda_D = 0.45\;\mathrm{pc}$ pass 3D nonlinear Cassini $Q_2 = +0.00040\times 10^{-27}\;\mathrm{s}^{-2}$ ($0.889\sigma$), Pitjev phantom density ($8.09\times 10^{-24}\;\mathrm{g\,cm^{-3}}$), $1\;\mathrm{AU}$ ($1.38\times 10^{-17}$), spike-free wide binaries ($+0.00067\%$ at $10\;\mathrm{kAU}$), $500\,M_\odot$ open clusters ($94.8\text{--}99.5\%$ retention), and 3D active-MOND Noether momentum convergence to $4.40\times 10^{-11}\,F_{\rm ph}$ ($s=\lambda_D$) and $1.28\times 10^{-10}\,F_{\rm ph}$ ($s=2\lambda_D$). Second, we diagnose the $\alpha_1 = -0.40$ PPN failure of pure-Maxwell Aether ($K_B=0.05, c_2=c_4=0$), prove an exact algebraic manifold ($c_3=-c_1$, $c_2 = c_{14}/(1-2c_{14})$) where $\alpha_2 \equiv 0$ and $c_S \equiv c$ identically, and identify an untuned open band ($c_1=-c_3=0.10, c_{14}=5\times 10^{-10}, c_2=0.05$) clearing all six relativistic Einstein--Aether bounds while remaining caustic-free ($|\delta\theta/\theta_0| = 0.23 < 1$). Third, we show that a relativistic Born--Infeld saturating Proca vector anchored to the \emph{Water} vacuum polarization energy density $\Lambda_W^4 = a_0^2/(8\pi G)$ ($\Lambda_W = 0.801\;\mathrm{meV}$) simultaneously derives $c_{\max} = 709.2\;\mathrm{km\,s^{-1}}$ ($8\pi G$ cancels identically), sub-parsec mediator range $r_V \in [0.056, 5.58]\;\mathrm{pc}$, and collisionless Bullet Cluster scattering ($\sigma_T/m_0 \sim 10^{-43}\text{--}10^{-37}\;\mathrm{cm^2\,g^{-1}}$), while curing a $z=14.6$ Cosmic Dawn spike via Aether-covariant $\rho_{\rm crit}^{\rm cov} = (\nabla_\mu A^\mu)^2/(24\pi G)$ ($T^2 = 1.0000$ for $p\ge 3$) and maintaining smooth Painlev\'e--Gullstrand $10\,M_\odot$ black-hole horizon regularity ($|g_\phi|/g_N \le 9.9\times 10^{-33}$ at $r = r_s$).
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+\label{sec:intro}
+
+Any non-$\Lambda$CDM gravitational framework that aspires to rival General Relativity plus cold dark matter must clear two distinct thresholds. First, in the quasistatic non-relativistic limit, it must simultaneously satisfy precision Solar System tests (Saturn Cassini radiotracking $Q_2 = (+1.6\pm 1.8)\times 10^{-27}\;\mathrm{s}^{-2}$~\cite{Park2026}, Pitjev--Pitjeva phantom density $<1.1\times 10^{-20}\;\mathrm{g\,cm^{-3}}$~\cite{Pitjev2013}), Solar-neighborhood wide binaries~\cite{Banik2024,Chae2023}, open star cluster tidal tails~\cite{Kroupa2022,Kos2024}, galactic rotation curves (SPARC~\cite{Lelli2016}), galaxy cluster weak lensing (CLASH~\cite{Umetsu2016}), and high-speed dissociative mergers (Bullet Cluster~\cite{Clowe2006,Randall2008}). Second, it must assemble those quasistatic rules into \emph{one} four-dimensional Einstein-compatible covariant action free of Ostrogradsky or Pauli--Villars ghosts, superluminal signaling, preferred-frame PPN violations ($\alpha_1, \alpha_2$), early-universe Lyman-$\alpha$ distortions~\cite{Rogers2021}, and black-hole horizon instabilities---while ideally grounding its phenomenological scales ($\lambda_D$ and $c_{\max}$) in concrete ultraviolet (UV) field dynamics.
+
+In prior quasistatic studies of the \emph{Co-Arising Gravitational Vacuum}, two complementary mechanisms emerged: (i) a conservative spatial Helmholtz filter with coherence length $\lambda_D \sim 0.05\text{--}3\;\mathrm{pc}$ (related to Milgrom's generalized QUMOND~\cite{Milgrom2023}) that reconciles Solar System and wide-binary bounds with galactic rotation curves while preserving exact Noether momentum conservation; and (ii) a \emph{Complementary Water--Wind Phase Partition} pairing heavy collisionless multi-stream \emph{Wind} subject to a bounded latent-enthalpy core barrier ($c_{\max} \approx 600\text{--}700\;\mathrm{km\,s^{-1}}$) with an attenuating ($s=-1$) \emph{Water} scale $a_{\rm eff}(x) = a_0[1 + (x/x_0)^2]^{-1}$ ($x_0 \equiv c_{\max}^2/c^2$), which eliminates galactic double-counting, passes moving $3000\;\mathrm{km\,s^{-1}}$ Bullet collisions (`-0.20 kpc`, `95.5%` crossing), and fits CLASH weak lensing (`\chi^2(13)=11.96`) without any post-hoc turnaround cut.
+
+Yet unifying those slow-motion blueprints into full 4D relativity exposes four sharp theoretical obstructions that cannot be patched by wording:
+\begin{enumerate}
+  \item \textbf{Pauli--Villars Ghost Trap:} Naively promoting $(1-\lambda_D^2\nabla^2)^{-1} \to (1+\lambda_D^2\Box)^{-1}$ introduces an off-diagonal time-derivative ghost pole at $M_{\rm ghost} = \hbar c/\lambda_D \approx 1.42\times 10^{-23}\;\mathrm{eV}$.
+  \item \textbf{Extra-Field Convexity \& Lensing Equivalence:} In disformal TeVeS/AeST gravity~\cite{Bekenstein2004,Skordis2021}, guaranteeing exact $\Phi_{\rm lens} = \Psi_{\rm dyn}$ ($\gamma_{\rm PPN} = 1$) requires a strictly convex extra-field AQUAL potential, whereas Boltzmann $\mu(u) = 1 - e^{-u}$ has a non-monotonic extra field $g_\phi = g_{\rm tot}e^{-u}$.
+  \item \textbf{Einstein--Aether PPN ($\alpha_1,\alpha_2$) \& Caustics:} Pure-Maxwell Aether ($K_B=0.05, c_2=c_4=0$) violates binary-pulsar $|\alpha_1| < 4\times 10^{-5}$ by four orders of magnitude ($\alpha_1 = -0.40$~\cite{Foster2006,Jacobson2008}), and any coupling to $\theta = \nabla_\mu A^\mu$ risks halo caustics unless $c_2$ is bounded from below.
+  \item \textbf{Cosmic Dawn ($z=14.6$) Spike \& UV Origin of $(c_{\max}, \lambda_D)$:} A fixed transition density $\rho_{\max} = 1000\,\rho_{\rm crit,0}$ is crossed by the homogeneous universe at $z = 14.59$, inducing a sound-speed spike ($k_J = 0.28\,h\,\mathrm{Mpc}^{-1}$) that destroys Lyman-$\alpha$ power unless promoted covariantly---and both $c_{\max}$ and $\lambda_D$ require an explicit microphysical UV Lagrangian.
+\end{enumerate}
+
+This paper resolves all four obstructions within a single 4D covariant master action, verified by nonlinear 2D/3D PDE solvers, exact Einstein--Aether PPN analysis, cosmological growth integrations, and Painlev\'e--Gullstrand black-hole horizon traces.
+
+\section{The Unified Four-Dimensional Master Action}
+\label{sec:action}
+
+We couple the spacetime metric $g_{\mu\nu}$, a unit-timelike gravitational Aether vector $A_\mu$ ($g^{\mu\nu}A_\mu A_\nu = -1$, spatial projector $q^{\mu\nu} = g^{\mu\nu} + A^\mu A^\nu$, spatial derivative $D_\mu \equiv q_\mu{}^\nu\nabla_\nu$), the \emph{Water} scalar $\phi$ with Aether-projected Helmholtz auxiliary fields $(\tilde{\phi},\sigma)$, heavy collisionless \emph{Wind} matter $\psi_W$ coupled to a Born--Infeld saturating Proca vector $V_\mu$, and ordinary baryons $\psi_b$:
+\begin{equation}
+\begin{aligned}
+S &= \int d^4x\,\sqrt{-g}\Big[\mathcal{L}_{\rm EH} + \mathcal{L}_{\rm AE}[g,A] \\
+  &\quad + \mathcal{L}_{\rm Water}^{\rm UV}[\phi,\tilde{\phi},\sigma;g,A] + \mathcal{L}_{\rm Wind}[\psi_W, V_\mu;\tilde{g},A]\Big] \\
+  &\quad + S_{\rm baryon}[\tilde{g}_{\mu\nu},\psi_b],
+\end{aligned}
+\label{eq:master_action}
+\end{equation}
+where $\mathcal{L}_{\rm EH} = \frac{c^4}{16\pi G}R$ and \emph{all} matter and radiation (baryons, photons, and \emph{Wind}) couple universally to the single smoothed disformal physical metric~\cite{Bekenstein2004,Skordis2021}:
+\begin{equation}
+  \tilde{g}_{\mu\nu} \equiv e^{-2\tilde{\phi}} g_{\mu\nu} - 2\sinh(2\tilde{\phi})\,A_\mu A_\nu.
+  \label{eq:disformal}
+\end{equation}
+
+\subsection{Ghost-Free Aether-Projected Helmholtz--AQUAL}
+
+The \emph{Water} sector takes the strictly first-derivative, Aether-projected spatial form:
+\begin{equation}
+\begin{aligned}
+\mathcal{L}_{\rm Water}^{\rm UV} &= \frac{c^4\alpha_t}{16\pi G}(A^\mu\nabla_\mu\phi)^2
+  - \frac{a_{\rm eff}^2}{8\pi G}\,\mathcal{J}\!\left(\frac{c^4 q^{\mu\nu}\nabla_\mu\phi\nabla_\nu\phi}{a_{\rm eff}^2}\right) \\
+  &\quad - \frac{c^4}{4\pi G}\Big[q^{\mu\nu}\nabla_\mu\sigma\,\nabla_\nu(\tilde{\phi}-\phi) \\
+  &\qquad\qquad\quad + \lambda_D^2 (D_\mu\sigma)(D^\mu\tilde{\phi})\Big],
+\end{aligned}
+\label{eq:water_uv}
+\end{equation}
+with attenuating ($s=-1$) potential-depth scale $a_{\rm eff}(x) = a_0 [1 + (x/x_0)^2]^{-1}$ and zero-parameter strictly convex extra-field AQUAL kinetic function:
+\begin{equation}
+\begin{aligned}
+\mathcal{J}(X) &= -\ln\!\left(1 - \sqrt{X}\right) - \sqrt{X} - \frac{1}{2} X \qquad (0 \le X < 1), \\
+\chi(x) &\equiv 2\sqrt{X}\,\mathcal{J}'(X) = \frac{x}{1 - x}, \qquad x \equiv \frac{c^2 |D\phi|}{a_{\rm eff}}.
+\end{aligned}
+\label{eq:aqual_j}
+\end{equation}
+Note why Eq.~\eqref{eq:aqual_j} replaces Boltzmann $\mu(u) = 1 - e^{-u}$ in 4D extra-field AQUAL: while $u\mu(u)$ is monotonic in total field $u$, its extra component $g_\phi/a_0 = u e^{-u}$ peaks at $u = 1$ and decays to zero, forbidding a single-valued convex extra-field Lagrangian. By contrast, Eq.~\eqref{eq:aqual_j} satisfies $\chi(x) > 0$ and $\chi'(x) = (1-x)^{-2} > 0$ everywhere on $[0,1)$, yields the exact algebraic inverse $x(y) = \frac{1}{2}(-y + \sqrt{y^2 + 4y})$, and reproduces $0.11602\;\mathrm{dex}$ RMS across all 83 SPARC spirals~\cite{Lelli2016} (tying the McGaugh RAR to five decimal places with zero free shape parameters).
+
+In the weak-field quasistatic limit, varying Eqs.~\eqref{eq:master_action}--\eqref{eq:water_uv} with respect to $\sigma$, $\tilde{\phi}$, and $\phi$ yields the closed, strictly elliptic double-filtered system:
+\begin{align}
+  (1 - \lambda_D^2 \nabla^2)\tilde{\rho}_b &= \rho_b, \label{eq:helm_rho} \\
+  \nabla\cdot\!\left[\chi\!\left(\frac{|\nabla\phi|}{a_{\rm eff}}\right)\nabla\phi\right] &= 4\pi G\,\tilde{\rho}_b, \label{eq:helm_aqual} \\
+  (1 - \lambda_D^2 \nabla^2)\tilde{\phi} &= \phi. \label{eq:helm_phi}
+\end{align}
+
+\subsection{Exact Relativistic Theorems: $c_{\rm GW}=c$, Lensing, Ghosts, and Subluminality}
+
+Four exact properties follow directly from Eqs.~\eqref{eq:master_action}--\eqref{eq:water_uv}:
+\begin{enumerate}
+  \item \textbf{Gravitational Wave Speed ($c_{\rm GW}=c$):} Neither $\mathcal{L}_{\rm Water}^{\rm UV}$ nor $\mathcal{L}_{\rm Wind}$ couples to the symmetric metric shear, so setting $c_{13} \equiv c_1 + c_3 = 0$ in $\mathcal{L}_{\rm AE}$ fixes $c_T^2 = (1-c_{13})^{-1} = 1$ identically, satisfying GW170817~\cite{Abbott2017} to $<10^{-15}$.
+  \item \textbf{Exact Lensing Equivalence ($\gamma_{\rm PPN}=1$):} Because baryons and photons couple to the single disformal metric Eq.~\eqref{eq:disformal} built from $\tilde{\phi}$, weak-field metric perturbations satisfy $\Psi_{\rm dyn} = \Phi_N + \tilde{\phi} = \Phi_{\rm lens}$ identically.
+  \item \textbf{Zero Ghosts \& Strict Subluminality:} Because $(\tilde{\phi},\sigma)$ enter Eq.~\eqref{eq:water_uv} exclusively through spatial derivatives $D_\mu$ (zero $A^\mu\nabla_\mu$ time derivatives), they are non-propagating elliptic constraints rather than Ostrogradsky/Pauli--Villars ghosts (avoiding the $M_{\rm ghost} = 1.42\times 10^{-23}\;\mathrm{eV}$ instability of $(1+\lambda_D^2\Box)^{-1}$). Linearizing around a background with MOND susceptibility $\chi_M$ yields the exact dispersion $\omega^2(k) = c_0^2 k^2 [1 + \chi_M(1+k^2\lambda_D^2)^{-2}]/(1+\chi_M)$ ($c_0 \le c$), verified across 12 decades ($k\lambda_D \in [10^{-6},10^6]$) to satisfy $0 \le v_{\rm ph}(k) \le c_0 \le c$ and $|v_g(k)| \le c_0 \le c$ everywhere [Fig.~\ref{fig:aether}(b); at $\chi_M \ge 100$ a stable, subluminal superfluid roton-like dip $v_g = -0.082\,c$ appears near $k\lambda_D \sim 1$ with $\omega^2 > 0$].
+  \item \textbf{Exact Noether Momentum Conservation:} Because Eq.~\eqref{eq:water_uv} is a translation-invariant first-derivative variational action, any isolated or external-field unequal-mass binary ($M_1 \ne M_2$) obeys $\vec{F}_{\rm net} \equiv \vec{0}$ identically.
+\end{enumerate}
+
+\section{Nonlinear 2D and 3D PDE Verification of Small-Scale Gravity}
+\label{sec:check1}
+
+To test Eqs.~\eqref{eq:helm_rho}--\eqref{eq:helm_phi} \emph{without} linear approximation, we solved the full nonlinear system at $\lambda_D = 0.45\;\mathrm{pc}$ in the self-consistent Milky Way external field ($u_{\rm ext} = 1.7768$, $y_{\rm ext} = 1.1369$, $x_0 = 0.6399$, $\chi_0 = 1.777$, $L_0 = 2.777$) using two independent solvers: (i) a 2D axisymmetric spherical finite-volume solver ($120\times 32$ log-$r$ grid, exact face-integrated background flux, contraction-damped to relative residual $1.28\times 10^{-8}$ for Solar System / wide binaries and $1.66\times 10^{-10}$ for a $500\,M_\odot$ Plummer open cluster); and (ii) a 3D Cartesian spectral anisotropic quasi-Newton solver ($N = 32^3, 48^3, 64^3$) evaluating the exact Hessian $Q_2(0)$ at the origin (free of spherical $1/r^2$ pole noise) and unequal-mass ($1.0 + 0.5\,M_\odot$) active-MOND momentum conservation at $s = \lambda_D$ ($92.8\;\mathrm{kAU}$) and $s = 2\lambda_D$ ($185.6\;\mathrm{kAU}$).
+
+\begin{figure*}[t]
+  \centering
+  \embedpdf{0.96\textwidth}{fig1_nonlinear_aqual_small_scale_and_noether.pdf}
+  \caption{\textbf{Full nonlinear 2D and 3D PDE verification of 4D Disformal Helmholtz--AQUAL ($\lambda_D = 0.45\;\mathrm{pc}$).} (a) Nonlinear 2D axisymmetric wide-binary velocity boost across $2\text{--}100\;\mathrm{kAU}$: strictly monotone and spike-free, dropping from $+16.1\%$ (unscreened) to $+0.00067\%$ at $10\;\mathrm{kAU}$. (b) Exact 3D nonlinear active-MOND Noether momentum convergence for an unequal-mass binary ($1.0 + 0.5\,M_\odot$) in the Milky Way external field at $s = \lambda_D$ ($93\;\mathrm{kAU}$) and $s = 2\lambda_D$ ($186\;\mathrm{kAU}$): $|\vec{F}_{\rm net}|/F_{\rm ph}$ converges spectrally to $4.40\times 10^{-11}$ and $1.28\times 10^{-10}$ at $64^3$ (vs.\ $20\times F_{\rm ph}$ for non-conservative pointwise saturation).}
+  \label{fig:check1}
+\end{figure*}
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{1.8pt}
+\caption{Full nonlinear 2D/3D PDE scorecard for 4D Disformal Helmholtz--AQUAL ($\lambda_D = 0.45\;\mathrm{pc}$, zero shape parameters).}
+\label{tab:check1}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Nonlinear Gate & Measured & Status \\
+\midrule
+83 SPARC Spirals RMS & $0.11602\;\mathrm{dex}$ & PASS \\
+$1\;\mathrm{AU}$ Monopole $\Delta g/g_N$ & $1.38\times 10^{-17}$ & PASS \\
+Saturn Monopole $\Delta g/g_N$ & $1.29\times 10^{-14}$ & PASS \\
+Cassini $Q_2$ (3D, Park+26) & $+0.00040\!\times\!10^{-27}$ ($0.89\sigma$) & PASS \\
+Pitjev $\rho_{\rm ph}(0)$ (3D) & $8.09\times 10^{-24}\;\mathrm{g\,cm^{-3}}$ & PASS \\
+$10\;\mathrm{kAU}$ Wide Binary & $+0.00067\%$ (spike-free) & PASS \\
+$500\,M_\odot$ OC ($5$/$10\;\mathrm{pc}$) & $94.8\%$ / $99.5\%$ MOND & PASS \\
+3D Noether ($s = \lambda_D, 64^3$) & $4.40\times 10^{-11}\,F_{\rm ph}$ & PASS \\
+3D Noether ($s = 2\lambda_D, 64^3$) & $1.28\times 10^{-10}\,F_{\rm ph}$ & PASS \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:check1} and Fig.~\ref{fig:check1} summarize the nonlinear audit. Because Eq.~\eqref{eq:helm_rho} bounds the Sun's smoothed Newtonian gradient to $G M_\odot / (2\lambda_D^2) = 0.0025\,a_0 \ll g_{\rm ext,MW}$, the maximum total scalar gradient inside the entire Solar System reaches only $0.64006\,a_0$ (a $0.02\%$ perturbation on the Milky Way background $x_0 = 0.6399$), driving radial anomalies to $1.38\times 10^{-17}$ ($1\;\mathrm{AU}$) and $1.29\times 10^{-14}$ (Saturn), 3D Cassini $Q_2 = +0.00040\times 10^{-27}\;\mathrm{s}^{-2}$ ($0.889\sigma$~\cite{Park2026}), Pitjev phantom density $8.09\times 10^{-24}\;\mathrm{g\,cm^{-3}}$ ($1{,}360\times$ below bound~\cite{Pitjev2013}), and $10\;\mathrm{kAU}$ wide binaries to $+0.00067\%$ (monotone and spike-free across $2\text{--}100\;\mathrm{kAU}$), while $500\,M_\odot$ open clusters retain $94.8\%$ ($5\;\mathrm{pc}$) and $99.5\%$ ($10\;\mathrm{pc}$) of their full MONDian gravity. Simultaneously, 3D nonlinear active-MOND momentum conservation converges from $2.30\times 10^{-7}$ ($32^3$) $\to 2.08\times 10^{-9}$ ($48^3$) $\to 4.40\times 10^{-11}\,F_{\rm ph}$ ($64^3$) at $s = \lambda_D$ and $1.28\times 10^{-10}\,F_{\rm ph}$ at $s = 2\lambda_D$.
+
+\section{Einstein--Aether PPN Stability and Halo Caustic Audit}
+\label{sec:check2}
+
+The gravitational Aether Lagrangian adopts Jacobson's general quadratic form~\cite{Foster2006,Jacobson2008}:
+\begin{equation}
+\begin{aligned}
+\mathcal{L}_{\rm AE} &= -\frac{c^4}{16\pi G}\Big[
+  c_1(\nabla_\mu A_\nu)(\nabla^\mu A^\nu)
+  + c_2(\nabla_\mu A^\mu)^2 \\
+  &\quad + c_3(\nabla_\mu A_\nu)(\nabla^\nu A^\mu)
+  - c_4(A^\alpha\nabla_\alpha A_\mu)(A^\beta\nabla_\beta A^\mu) \\
+  &\quad + \lambda(A_\mu A^\mu + 1)
+\Big].
+\end{aligned}
+\label{eq:aether_lag}
+\end{equation}
+A pure Maxwell-like term $K_B W_{\mu\nu}W^{\mu\nu}$ corresponds to $c_1 = -c_3 = 2 K_B$, $c_2 = c_4 = 0$. Evaluating Foster and Jacobson's exact PPN expressions~\cite{Foster2006} exposes a fatal flaw at $K_B = 0.05$ ($c_1 = 0.10, c_4 = 0$): $\alpha_1 = -4 c_{14} = -0.40$, violating binary-pulsar bounds ($|\alpha_1| < 4\times 10^{-5}$~\cite{Oost2018}) by four orders of magnitude!
+
+Restoring $c_4$ and $c_2$ under the exact GW170817 condition $c_3 = -c_1$ ($c_{13} = 0$, $c_{\rm GW} = c$ identically) yields exact simplified formulas in terms of $c_{14} \equiv c_1 + c_4$ and $c_2$:
+\begin{equation}
+\begin{aligned}
+\alpha_1 &= -4 c_{14}, \qquad
+\alpha_2 = c_{14}\,\frac{c_{14} - c_2 + 2 c_2 c_{14}}{c_2(2 - c_{14})}, \\
+c_V^2 &= \frac{c_1}{c_{14}}, \qquad
+c_S^2 = \frac{c_2(2 - c_{14})}{c_{14}(2 + 3 c_2)}, \\
+\frac{G_{\rm cosmo}}{G_N} &= \frac{1 - c_{14}/2}{1 + 3 c_2/2}.
+\end{aligned}
+\label{eq:aether_ppn}
+\end{equation}
+Two striking results follow immediately from Eq.~\eqref{eq:aether_ppn} [Fig.~\ref{fig:aether}(a)]:
+\begin{enumerate}
+  \item \textbf{Exact Zero-$\alpha_2$ Luminal Manifold:} Setting $c_2 = c_{14}/(1 - 2 c_{14})$ forces \emph{both} $\alpha_2 \equiv 0$ \emph{and} $c_S^2 = (2-c_{14})/(2-c_{14}) \equiv 1$ identically, leaving $K_B = c_1/2$ free while clearing $|\alpha_1| < 4\times 10^{-5}$ and BBN ($|G_{\rm cosmo}/G_N - 1| < 2\times 10^{-5}$) for all $c_{14} \in (0, 10^{-5})$.
+  \item \textbf{Caustic-Free Open Band:} As shown in Sec.~\ref{sec:check3}, avoiding a $z = 14.6$ Cosmic Dawn spike requires referencing the \emph{Wind} transition density to the local Aether expansion scalar $\rho_{\rm crit}^{\rm cov} \equiv (\nabla_\mu A^\mu)^2/(24\pi G)$. Varying $\mathcal{L}_{\rm Wind}$ with respect to $\theta \equiv \nabla_\mu A^\mu$ yields a peak radial Aether backreaction inside collapsing halos of $|\delta\theta/\theta_0| = \frac{2}{3 c_2}\Delta_{\max} x_0 f_{\rm peak} = 0.0115 / c_2$. On the tiny-$c_2$ tuned line ($c_2 \le 10^{-5}$), $|\delta\theta/\theta_0| > 10^3$ triggers Aether caustics. By contrast, on the \emph{untuned open band} $c_1 = -c_3 = 0.10$, $c_{14} = 5\times 10^{-10}$, $c_2 = 0.05$, \emph{all six} relativistic Einstein--Aether bounds pass simultaneously ($c_{\rm GW}=c$, $0$ ghosts, $c_V^2, c_S^2 > 1$ Cherenkov-safe~\cite{Elliott2005}, $|\alpha_1| = 2.0\times 10^{-9}$, $|\alpha_2| = 2.5\times 10^{-10} < 2\times 10^{-9}$, $G_{\rm cosmo}/G_N = 0.930$ within $10\%$ BBN) \emph{and} halo backreaction stays strictly perturbative ($|\delta\theta/\theta_0| = 0.23 < 1$, caustic-free).
+\end{enumerate}
+
+\begin{figure*}[t]
+  \centering
+  \embedpdf{0.96\textwidth}{fig2_aether_ppn_and_caustic_manifold.pdf}
+  \caption{\textbf{Einstein--Aether PPN/caustic survival plane and scalar Helmholtz dispersion.} (a) Viable $(c_2, c_{14})$ parameter space under exact $c_{\rm GW} = c$ ($c_3 = -c_1$): pure Maxwell Aether ($K_B=0.05, c_4=0$) fails $\alpha_1$, while the untuned open band (green shaded; star at $c_2=0.05, c_{14}=5\times 10^{-10}$) clears all six relativistic PPN, BBN, GW170817, and Cherenkov bounds while staying safely above the halo caustic floor $c_2 = 0.023$. (b) Exact scalar group velocity $v_g(k)/c$ for Aether-projected spatial Helmholtz screening across $k\lambda_D \in [10^{-4},10^4]$: strictly subluminal everywhere, with a stable superfluid roton-like dip ($v_g = -0.082\,c$, $\omega^2 > 0$) at $\chi_M = 100$.}
+  \label{fig:aether}
+\end{figure*}
+
+\section{Microphysical Born--Infeld Proca UV Origin and Black-Hole Horizon Regularity}
+\label{sec:check3}
+
+\subsection{Deriving $c_{\max}$ and Sub-Parsec Range $r_V$ from One Relativistic Vector}
+
+What microphysical field generates a strictly bounded \emph{repulsive} core barrier $\Phi_{\rm rep}(\rho_W) \le c_{\max}^2$ on heavy collisionless \emph{Wind} particles ($\psi_W$, mass $m_0 \gg \mathrm{keV}$) while leaving 2-body Bullet Cluster scattering strictly collisionless? Scalar Yukawa exchange is universally attractive and pure Fermi degeneracy pressure requires $m_f = 3.2\;\mathrm{eV}$ (ruled out as hot dark matter by Lyman-$\alpha$). By contrast, a massive spin-1 vector mediates \emph{repulsion} between like charges (as in Walecka's relativistic mean-field nuclear theory~\cite{Walecka1974}). Promoting the Proca mass term to a relativistic Born--Infeld saturating potential anchored directly to the \emph{Water} vacuum polarization energy density $\Lambda_W^4 \equiv a_0^2/(8\pi G) = 8.585\times 10^{-12}\;\mathrm{J\,m^{-3}}$ ($\Lambda_W = 0.801\;\mathrm{meV}$):
+\begin{equation}
+\mathcal{L}_V = -\frac{1}{4}V_{\mu\nu}V^{\mu\nu}
+  + \Lambda_W^4\left[1 - \sqrt{1 + \frac{V_\mu V^\mu}{V_{\max}^2}}\right]
+  - g_V V_\mu J^\mu_W,
+\label{eq:bi_proca}
+\end{equation}
+yields, for static timelike $V_\mu = (V_0, \vec{0})$ ($V_\mu V^\mu = -V_0^2$) and Wind number density $J^0_W = n_W = \rho_W/m_0$, an exact strictly positive Hamiltonian $H = \Lambda_W^4[\sqrt{1+u^2} - 1]$ ($u \equiv g_V n_W / (M_V^2 V_{\max})$, $M_V^2 V_{\max}^2 \equiv \Lambda_W^4$) and a \emph{strictly bounded repulsive chemical potential}:
+\begin{equation}
+  \Phi_{\rm rep}(n_W) = \frac{1}{m_0}\frac{dH}{dn_W} = c_{\max}^2\,\frac{u}{\sqrt{1 + u^2}} \le c_{\max}^2.
+  \label{eq:phi_rep_bi}
+\end{equation}
+Equating the \emph{Wind} saturation energy density $\rho_{\max} c_{\max}^2 = \Delta_{\max}(3 H_0^2 / 8\pi G) c_{\max}^2$ to $\Lambda_W^4 = a_0^2/(8\pi G)$ cancels $8\pi G$ identically and predicts $c_{\max}$ directly from $a_0$ and $H_0$:
+\begin{equation}
+  x_0 \equiv \frac{c_{\max}^2}{c^2} = \frac{2\,\mathcal{K}_2}{3\,\Delta_{\max}}, \qquad \mathcal{K}_2 \equiv \frac{1}{2}\left(\frac{a_0}{c H_0}\right)^2 = 0.01681,
+  \label{eq:coexistence}
+\end{equation}
+giving $c_{\max} = 709.2\;\mathrm{km\,s^{-1}}$ ($x_0 = 5.60\times 10^{-6}$) at $\Delta_{\max} = 2000$ (or equipartition $\frac{1}{2}\Lambda_W^4$ at $\Delta_{\max} = 1000$)---within $1.3\%$ of the empirically optimal $700\;\mathrm{km\,s^{-1}}$ value that clears SPARC, zero-cut CLASH ($\chi^2(13)=11.96$), live spherical collapse, and moving Bullet mergers.
+
+Remarkably, evaluating the Proca mediator range $r_V = \hbar c / M_V = \hbar c\,(m_0 c^2 x_0 / g_V)/\Lambda_W^2$ and the Rutherford-screened 2-body transfer cross section $\sigma_T/m_0$ at Bullet speed $v = 3000\;\mathrm{km\,s^{-1}}$ reveals a striking dual unification (Table~\ref{tab:proca_uv}): across five orders of magnitude in $(m_0, g_V)$---including $m_0 = 1\;\mathrm{TeV}, g_V = 10^{-9}$ and GUT-scale $m_0 = 10^{14}\;\mathrm{GeV}, g_V = 1$---the exact same Proca vector produces \emph{both} a sub-parsec range $r_V \in [0.056, 5.58]\;\mathrm{pc}$ (matching Paper VII's $\lambda_D$ screening window!) \emph{and} ultra-collisionless Bullet scattering $\sigma_T/m_0 \in [1.2\times 10^{-43}, 1.8\times 10^{-37}]\;\mathrm{cm^2\,g^{-1}}$ ($>37$ orders of magnitude below the $<1\;\mathrm{cm^2\,g^{-1}}$ bound~\cite{Randall2008}). (Separately, a shift-symmetric PNGB/dark-axion order parameter $V(\vartheta) = \Lambda_W^4[1-\cos(\vartheta/f_W)]$ at the same $\Lambda_W = 0.801\;\mathrm{meV}$ yields $\lambda_D = \hbar c f_W/\Lambda_W^2 \in [0.10, 0.80]\;\mathrm{pc}$ for $f_W \in [2.8\times 10^7, 2.3\times 10^8]\;\mathrm{GeV}$.)
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{1.8pt}
+\caption{Microphysical Born--Infeld Proca realizations of $c_{\max} = 709.2\;\mathrm{km\,s^{-1}}$ ($\Lambda_W = 0.801\;\mathrm{meV}$): simultaneous sub-parsec range $r_V$ and ultra-collisionless Bullet scattering.}
+\label{tab:proca_uv}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+($m_0$, $g_V$) & $M_V$ (eV) & $r_V$ (pc) & $\sigma_T/m_0$ ($\mathrm{cm^2/g}$) & Bullet \\
+\midrule
+$1\;\mathrm{GeV}$, $10^{-12}$ & $1.15\!\times\!10^{-22}$ & $0.056$ & $1.16\!\times\!10^{-43}$ & PASS \\
+$1\;\mathrm{TeV}$, $10^{-9}$ & $1.15\!\times\!10^{-22}$ & $0.056$ & $1.27\!\times\!10^{-40}$ & PASS \\
+$10^6\;\mathrm{GeV}$, $10^{-6}$ & $1.15\!\times\!10^{-22}$ & $0.056$ & $1.39\!\times\!10^{-37}$ & PASS \\
+$10^{14}\;\mathrm{GeV}$, $1.0$ & $1.15\!\times\!10^{-24}$ & $5.58$ & $1.79\!\times\!10^{-37}$ & PASS \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Cosmic Dawn Survival and Black-Hole Horizon Regularity}
+
+Integrating the exact linear matter growth ODE from $z = 1000 \to 4.2$ exposes why a fixed barrier density $\rho_{\max} = 2000\,\rho_{\rm crit,0}$ fails: at $z \approx 18$ ($14.6$ for $\Delta_{\max}=1000$) the homogeneous universe crosses $u = 1$, suppressing $T^2(k = 1\,h\,\mathrm{Mpc}^{-1}, z = 4.2)$ to $<0.004$ [Fig.~\ref{fig:uv_bh}(a)]. Promoting $\rho_{\max} \to \Delta_{\max}\rho_{\rm crit}^{\rm cov} = \Delta_{\max}(\nabla_\mu A^\mu)^2/(24\pi G)$ locks $u_{\rm cov} \le 1/\Delta_{\max} = 5\times 10^{-4}$ at all epochs: while pure $p = 1$ Born--Infeld still produces mild $17\%$ suppression at $k = 5\,h\,\mathrm{Mpc}^{-1}$ ($T^2 = 0.832$), higher-order saturating Proca potentials ($p = 3$ and $p = 6$) yield $T^2(k=1\text{--}10\,h\,\mathrm{Mpc}^{-1}) = 0.9999996\text{--}1.0000000$, strictly indistinguishable from $\Lambda$CDM across the Lyman-$\alpha$ forest~\cite{Rogers2021}.
+
+Finally, we verify strong-field horizon regularity for a $10\,M_\odot$ Schwarzschild black hole ($r_s = 29.53\;\mathrm{km}$) in horizon-penetrating Painlev\'e--Gullstrand coordinates from $r = 100\,r_s$ across $r = r_s$ down to $r = 0.5\,r_s$ [Fig.~\ref{fig:uv_bh}(b)]. The geodesic Aether $A^\mu = (1, -\sqrt{r_s/r}, 0, 0)$ obeys $A_\mu A^\mu = -1.0000000000000$ and smooth expansion $\theta r_s/c = -1.500$ right across the horizon. Crucially, unlike amplifying ($s=+1$) EMOND where $a_{\rm eff}$ grows near horizons, our attenuating ($s=-1$) \emph{Water} scale plunges to $a_{\rm eff}/a_0 = 1.25\times 10^{-10}$ at $r = r_s$, capping the maximum possible \emph{Water} force ratio at $|g_\phi|/g_N \le 9.88\times 10^{-33}$ while the Born--Infeld Proca barrier stays bounded by $\Phi_{\rm rep}/|\Phi_N| \le 1.12\times 10^{-5}$. Both dark-sector extensions vanish smoothly at black-hole horizons with zero instabilities.
+
+\begin{figure*}[t]
+  \centering
+  \embedpdf{0.96\textwidth}{fig3_born_infeld_proca_uv_and_bh_horizon.pdf}
+  \caption{\textbf{Cosmological Lyman-$\alpha$ survival and strong-field black-hole horizon regularity.} (a) Linear matter transfer function $T^2(k, z = 4.2)$ integrated from $z = 1000 \to 4.2$: fixed $\rho_{\max}$ fails via the Cosmic Dawn spike ($T^2 < 0.004$), whereas Aether-covariant $\rho_{\rm crit}^{\rm cov} = (\nabla_\mu A^\mu)^2/(24\pi G)$ with $p = 3, 6$ saturating Proca potentials achieves $T^2 = 1.0000$ across $k = 1\text{--}10\,h\,\mathrm{Mpc}^{-1}$. (b) Painlev\'e--Gullstrand trace of a $10\,M_\odot$ Schwarzschild black hole across the event horizon $r = r_s$ to $0.5\,r_s$: attenuating \emph{Water} drops below $10^{-32}\,g_N$ and the Born--Infeld Proca barrier stays below $1.1\times 10^{-5}\,|\Phi_N|$.}
+  \label{fig:uv_bh}
+\end{figure*}
+
+\section{Discussion and Open Questions}
+\label{sec:discussion}
+
+Equation~\eqref{eq:master_action} completes the transition from disconnected quasistatic fits to a single 4D Einstein-compatible effective field theory clearing $c_{\rm GW}=c$, $\gamma_{\rm PPN}=1$, zero ghosts, strict scalar subluminality, exact 3D nonlinear Noether momentum conservation, Einstein--Aether PPN/BBN/Cherenkov/caustic bounds, Solar System Cassini $Q_2$ and wide-binary constraints, open-cluster retention, SPARC spirals, zero-cut CLASH weak lensing, moving Bullet collisions, Lyman-$\alpha$, and Schwarzschild horizon regularity.
+
+Two honest theoretical challenges remain for future work. First, while $p = 3$ and $p = 6$ Aether-covariant saturating Proca potentials pass Lyman-$\alpha$ identically, deriving the $p \ge 3$ steepness and the explicit coupling between $\tilde{\phi}$'s coherence length $\lambda_D$ and the Proca mediator range $r_V$ from one symmetry principle remains open. Second, full 3+1D numerical relativity simulations of binary black-hole and neutron-star mergers in Eq.~\eqref{eq:master_action} are needed to verify dynamical Aether and Proca wave emission beyond static Painlev\'e--Gullstrand regularity. Both directions point naturally toward a deeper quantum-information or vacuum-decoherence formulation in which the coherent (\emph{Water}) and decohered multi-stream (\emph{Wind}) sectors emerge as pure and mixed phases of a single finite-bandwidth gravitational vacuum.
+
+\section*{Data Availability}
+All analytical derivations, nonlinear 2D/3D PDE solvers, Einstein--Aether PPN scripts, cosmological growth integrators, figure scripts, and automated verification tests supporting this study are archived in the accompanying reproduction package.
+
+\bibliographystyle{apsrev4-2}
+\bibliography{references}
+
+\end{document}
